@@ -1,0 +1,32 @@
+{
+  "name": "snipfix",
+  "version": "1.0.0",
+  "description": "SnipFix detects repetitive code patterns and suggests concise, refactored snippets to simplify your JavaScript code",
+  "keywords": [
+    "npm"
+  ],
+  "homepage": "https://github.com/Hina-developer/SnipFix#readme",
+  "bugs": {
+    "url": "https://github.com/Hina-developer/SnipFix/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Hina-developer/SnipFix.git"
+  },
+  "license": "ISC",
+  "author": "Hina Shahbaz",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm run test"
+  },
+  "dependencies": {
+    "@babel/generator": "^7.29.1",
+    "@babel/parser": "^7.29.0",
+    "@babel/traverse": "^7.29.0",
+    "chalk": "^4.1.2"
+  },
+  "bin": {
+    "snipfix": "./index.js"
+  }
+}
